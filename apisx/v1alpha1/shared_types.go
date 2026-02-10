@@ -21,21 +21,23 @@ import (
 )
 
 type (
-	AllowedRoutes              = v1.AllowedRoutes
-	ListenerTLSConfig          = v1.ListenerTLSConfig
-	Group                      = v1.Group
-	Hostname                   = v1.Hostname
-	Kind                       = v1.Kind
-	ObjectName                 = v1.ObjectName
-	PortNumber                 = v1.PortNumber
-	ProtocolType               = v1.ProtocolType
-	RouteGroupKind             = v1.RouteGroupKind
-	SectionName                = v1.SectionName
-	Namespace                  = v1.Namespace
-	Duration                   = v1.Duration
-	PolicyStatus               = v1.PolicyStatus
-	LocalPolicyTargetReference = v1.LocalPolicyTargetReference
-	SessionPersistence         = v1.SessionPersistence
+	AllowedRoutes                             = v1.AllowedRoutes
+	ListenerTLSConfig                         = v1.ListenerTLSConfig
+	Group                                     = v1.Group
+	Hostname                                  = v1.Hostname
+	Kind                                      = v1.Kind
+	ObjectName                                = v1.ObjectName
+	PortNumber                                = v1.PortNumber
+	PreciseHostname                           = v1.PreciseHostname
+	ProtocolType                              = v1.ProtocolType
+	RouteGroupKind                            = v1.RouteGroupKind
+	SectionName                               = v1.SectionName
+	Namespace                                 = v1.Namespace
+	Duration                                  = v1.Duration
+	PolicyStatus                              = v1.PolicyStatus
+	LocalPolicyTargetReference                = v1.LocalPolicyTargetReference
+	LocalPolicyTargetReferenceWithSectionName = v1.LocalPolicyTargetReferenceWithSectionName
+	SessionPersistence                        = v1.SessionPersistence
 )
 
 // ParentGatewayReference identifies an API object including its namespace,

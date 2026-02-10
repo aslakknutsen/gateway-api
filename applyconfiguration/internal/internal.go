@@ -1917,6 +1917,50 @@ var schemaYAML = typed.YAMLObject(`types:
     - name: percent
       type:
         scalar: numeric
+- name: io.k8s.sigs.gateway-api.apisx.v1alpha1.ExternalServiceEndpoint
+  map:
+    fields:
+    - name: host
+      type:
+        scalar: string
+      default: ""
+    - name: port
+      type:
+        scalar: numeric
+      default: 0
+    - name: protocol
+      type:
+        scalar: string
+      default: ""
+- name: io.k8s.sigs.gateway-api.apisx.v1alpha1.GatewayExternalServiceSpec
+  map:
+    fields:
+    - name: data
+      type:
+        map:
+          elementType:
+            scalar: string
+    - name: endpoint
+      type:
+        namedType: io.k8s.sigs.gateway-api.apisx.v1alpha1.ExternalServiceEndpoint
+      default: {}
+    - name: failureMode
+      type:
+        scalar: string
+    - name: priority
+      type:
+        scalar: numeric
+    - name: targetRef
+      type:
+        namedType: io.k8s.sigs.gateway-api.apis.v1.LocalPolicyTargetReferenceWithSectionName
+      default: {}
+    - name: timeout
+      type:
+        scalar: string
+    - name: type
+      type:
+        scalar: string
+      default: ""
 - name: io.k8s.sigs.gateway-api.apisx.v1alpha1.ListenerEntry
   map:
     fields:
@@ -2085,6 +2129,27 @@ var schemaYAML = typed.YAMLObject(`types:
     - name: spec
       type:
         namedType: io.k8s.sigs.gateway-api.apisx.v1alpha1.BackendTrafficPolicySpec
+      default: {}
+    - name: status
+      type:
+        namedType: io.k8s.sigs.gateway-api.apis.v1.PolicyStatus
+      default: {}
+- name: io.k8s.sigs.gateway-api.apisx.v1alpha1.XGatewayExternalService
+  map:
+    fields:
+    - name: apiVersion
+      type:
+        scalar: string
+    - name: kind
+      type:
+        scalar: string
+    - name: metadata
+      type:
+        namedType: io.k8s.apimachinery.pkg.apis.meta.v1.ObjectMeta
+      default: {}
+    - name: spec
+      type:
+        namedType: io.k8s.sigs.gateway-api.apisx.v1alpha1.GatewayExternalServiceSpec
       default: {}
     - name: status
       type:

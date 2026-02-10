@@ -99,6 +99,8 @@ func (f *sharedInformerFactory) ForResource(resource schema.GroupVersionResource
 		// Group=gateway.networking.x-k8s.io, Version=v1alpha1
 	case v1alpha1.SchemeGroupVersion.WithResource("xbackendtrafficpolicies"):
 		return &genericInformer{resource: resource.GroupResource(), informer: f.Experimental().V1alpha1().XBackendTrafficPolicies().Informer()}, nil
+	case v1alpha1.SchemeGroupVersion.WithResource("xgatewayexternalservices"):
+		return &genericInformer{resource: resource.GroupResource(), informer: f.Experimental().V1alpha1().XGatewayExternalServices().Informer()}, nil
 	case v1alpha1.SchemeGroupVersion.WithResource("xlistenersets"):
 		return &genericInformer{resource: resource.GroupResource(), informer: f.Experimental().V1alpha1().XListenerSets().Informer()}, nil
 	case v1alpha1.SchemeGroupVersion.WithResource("xmeshes"):

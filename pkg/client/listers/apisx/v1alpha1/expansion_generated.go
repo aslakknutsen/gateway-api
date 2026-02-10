@@ -26,6 +26,14 @@ type XBackendTrafficPolicyListerExpansion interface{}
 // XBackendTrafficPolicyNamespaceLister.
 type XBackendTrafficPolicyNamespaceListerExpansion interface{}
 
+// XGatewayExternalServiceListerExpansion allows custom methods to be added to
+// XGatewayExternalServiceLister.
+type XGatewayExternalServiceListerExpansion interface{}
+
+// XGatewayExternalServiceNamespaceListerExpansion allows custom methods to be added to
+// XGatewayExternalServiceNamespaceLister.
+type XGatewayExternalServiceNamespaceListerExpansion interface{}
+
 // XListenerSetListerExpansion allows custom methods to be added to
 // XListenerSetLister.
 type XListenerSetListerExpansion interface{}

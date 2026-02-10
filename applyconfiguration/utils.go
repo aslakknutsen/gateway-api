@@ -256,6 +256,10 @@ func ForKind(kind schema.GroupVersionKind) interface{} {
 		return &apisxv1alpha1.BackendTrafficPolicySpecApplyConfiguration{}
 	case v1alpha1.SchemeGroupVersion.WithKind("BudgetDetails"):
 		return &apisxv1alpha1.BudgetDetailsApplyConfiguration{}
+	case v1alpha1.SchemeGroupVersion.WithKind("ExternalServiceEndpoint"):
+		return &apisxv1alpha1.ExternalServiceEndpointApplyConfiguration{}
+	case v1alpha1.SchemeGroupVersion.WithKind("GatewayExternalServiceSpec"):
+		return &apisxv1alpha1.GatewayExternalServiceSpecApplyConfiguration{}
 	case v1alpha1.SchemeGroupVersion.WithKind("ListenerEntry"):
 		return &apisxv1alpha1.ListenerEntryApplyConfiguration{}
 	case v1alpha1.SchemeGroupVersion.WithKind("ListenerEntryStatus"):
@@ -276,6 +280,8 @@ func ForKind(kind schema.GroupVersionKind) interface{} {
 		return &apisxv1alpha1.RetryConstraintApplyConfiguration{}
 	case v1alpha1.SchemeGroupVersion.WithKind("XBackendTrafficPolicy"):
 		return &apisxv1alpha1.XBackendTrafficPolicyApplyConfiguration{}
+	case v1alpha1.SchemeGroupVersion.WithKind("XGatewayExternalService"):
+		return &apisxv1alpha1.XGatewayExternalServiceApplyConfiguration{}
 	case v1alpha1.SchemeGroupVersion.WithKind("XListenerSet"):
 		return &apisxv1alpha1.XListenerSetApplyConfiguration{}
 	case v1alpha1.SchemeGroupVersion.WithKind("XMesh"):

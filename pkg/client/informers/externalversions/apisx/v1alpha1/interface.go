@@ -26,6 +26,8 @@ import (
 type Interface interface {
 	// XBackendTrafficPolicies returns a XBackendTrafficPolicyInformer.
 	XBackendTrafficPolicies() XBackendTrafficPolicyInformer
+	// XGatewayExternalServices returns a XGatewayExternalServiceInformer.
+	XGatewayExternalServices() XGatewayExternalServiceInformer
 	// XListenerSets returns a XListenerSetInformer.
 	XListenerSets() XListenerSetInformer
 	// XMeshes returns a XMeshInformer.
@@ -46,6 +48,11 @@ func New(f internalinterfaces.SharedInformerFactory, namespace string, tweakList
 // XBackendTrafficPolicies returns a XBackendTrafficPolicyInformer.
 func (v *version) XBackendTrafficPolicies() XBackendTrafficPolicyInformer {
 	return &xBackendTrafficPolicyInformer{factory: v.factory, namespace: v.namespace, tweakListOptions: v.tweakListOptions}
+}
+
+// XGatewayExternalServices returns a XGatewayExternalServiceInformer.
+func (v *version) XGatewayExternalServices() XGatewayExternalServiceInformer {
+	return &xGatewayExternalServiceInformer{factory: v.factory, namespace: v.namespace, tweakListOptions: v.tweakListOptions}
 }
 
 // XListenerSets returns a XListenerSetInformer.

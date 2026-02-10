@@ -32,6 +32,10 @@ func (c *FakeExperimentalV1alpha1) XBackendTrafficPolicies(namespace string) v1a
 	return newFakeXBackendTrafficPolicies(c, namespace)
 }
 
+func (c *FakeExperimentalV1alpha1) XGatewayExternalServices(namespace string) v1alpha1.XGatewayExternalServiceInterface {
+	return newFakeXGatewayExternalServices(c, namespace)
+}
+
 func (c *FakeExperimentalV1alpha1) XListenerSets(namespace string) v1alpha1.XListenerSetInterface {
 	return newFakeXListenerSets(c, namespace)
 }

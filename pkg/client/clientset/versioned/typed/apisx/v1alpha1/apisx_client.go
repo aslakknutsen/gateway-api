@@ -29,6 +29,7 @@ import (
 type ExperimentalV1alpha1Interface interface {
 	RESTClient() rest.Interface
 	XBackendTrafficPoliciesGetter
+	XGatewayExternalServicesGetter
 	XListenerSetsGetter
 	XMeshesGetter
 }
@@ -40,6 +41,10 @@ type ExperimentalV1alpha1Client struct {
 
 func (c *ExperimentalV1alpha1Client) XBackendTrafficPolicies(namespace string) XBackendTrafficPolicyInterface {
 	return newXBackendTrafficPolicies(c, namespace)
+}
+
+func (c *ExperimentalV1alpha1Client) XGatewayExternalServices(namespace string) XGatewayExternalServiceInterface {
+	return newXGatewayExternalServices(c, namespace)
 }
 
 func (c *ExperimentalV1alpha1Client) XListenerSets(namespace string) XListenerSetInterface {
